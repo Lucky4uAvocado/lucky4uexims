@@ -69,8 +69,8 @@ export default function Contact() {
                   </div>
                   <div className="space-y-1">
                     <div className="text-xs font-mono text-[#7E9382] uppercase tracking-wider">Direct Phone</div>
-                    <a href="tel:+919999999999" className="text-sm font-semibold text-[#071912] hover:text-[#C5A059] transition-colors">
-                      +91 9999999999
+                    <a href="tel:+918577262040" className="text-sm font-semibold text-[#071912] hover:text-[#C5A059] transition-colors">
+                      +91 8577262040
                     </a>
                   </div>
                 </div>
@@ -81,8 +81,8 @@ export default function Contact() {
                   </div>
                   <div className="space-y-1">
                     <div className="text-xs font-mono text-[#7E9382] uppercase tracking-wider">Email Inquiry</div>
-                    <a href="mailto:info@lucky4u.com" className="text-sm font-semibold text-[#071912] hover:text-[#C5A059] transition-colors">
-                      info@lucky4u.com
+                    <a href="mailto:info@lucky4uexims.com" className="text-sm font-semibold text-[#071912] hover:text-[#C5A059] transition-colors">
+                      info@lucky4uexims.com
                     </a>
                   </div>
                 </div>

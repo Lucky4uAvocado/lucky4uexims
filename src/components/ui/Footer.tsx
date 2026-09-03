@@ -77,14 +77,14 @@ export default function Footer() {
             </div>
             <div className="flex items-center gap-2.5 pt-1">
               <Phone className="w-4 h-4 text-[#C5A059] shrink-0" />
-              <a href="tel:+919999999999" className="hover:text-white transition-colors">
-                +91 9999999999
+              <a href="tel:+918577262040" className="hover:text-white transition-colors">
+                +91 8577262040
               </a>
             </div>
             <div className="flex items-center gap-2.5">
               <Mail className="w-4 h-4 text-[#C5A059] shrink-0" />
-              <a href="mailto:info@lucky4u.com" className="hover:text-white transition-colors">
-                info@lucky4u.com
+              <a href="mailto:info@lucky4uexims.com" className="hover:text-white transition-colors">
+                info@lucky4uexims.com
               </a>
             </div>
           </div>
